@@ -79,7 +79,7 @@ echo ========================================
 echo.
 
 REM Ejecutar la aplicación
-streamlit run streamlit_app.py --server.port 8501 --server.headless true
+streamlit run streamlit_app.py --server.port 8502 --server.headless true
 
 REM Si llegamos aquí, la aplicación se cerró
 echo.
